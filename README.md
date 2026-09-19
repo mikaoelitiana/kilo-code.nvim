@@ -1,6 +1,6 @@
 # KiloCode.nvim
 
-A Neovim plugin that integrates [KiloCode CLI](https://github.com/Kilo-Code/kilo-code) into Neovim, providing a sidebar interface and automatic file change detection.
+A Neovim plugin that integrates [KiloCode CLI](https://github.com/kilo-org/kilocode) into Neovim, providing a sidebar interface and automatic file change detection.
 
 ## Features
 
